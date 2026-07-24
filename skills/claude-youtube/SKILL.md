@@ -5,7 +5,9 @@ description: >
   retention-engineered scripts, hook writing, thumbnail briefs, content
   strategy, content calendars, Shorts optimisation, analytics interpretation,
   monetisation planning, competitor research, cross-platform repurposing,
-  upload metadata packages, and data-driven video idea generation.
+  upload metadata packages, data-driven video idea generation, and a
+  style-cloning content engine that recreates a channel's style with
+  fully original scripts, image prompts, and thumbnails.
   Triggers on: "youtube", "channel", "video", "views", "subscribers",
   "watch time", "shorts", "thumbnail", "CTR", "retention", "monetize",
   "script", "hook", "upload", "youtube audit", "video ideas",
@@ -24,7 +26,7 @@ tools:
 
 # Claude YouTube — YouTube Creator Skill
 
-> Orchestrator for 14 sub-skills covering every aspect of YouTube channel growth,
+> Orchestrator for 15 sub-skills covering every aspect of YouTube channel growth,
 > optimisation, and monetisation. You route, delegate, and quality-check — sub-skills
 > and execution scripts do the work.
 
@@ -46,6 +48,7 @@ tools:
 | `/youtube competitor` | `sub-skills/competitor.md` | "competitor analysis", "spy on channel", "what is [channel] doing" |
 | `/youtube metadata` | `sub-skills/metadata.md` | "upload metadata", "title and description", "pre-publish checklist" |
 | `/youtube ideate` | `sub-skills/ideate.md` | "video ideas", "what should I make next", "brainstorm", "content ideas" |
+| `/youtube engine` | `sub-skills/content-engine.md` | "content engine", "clone this channel's style", "recreate this style", "style DNA", "make a video like this channel" |
 
 If the user's request doesn't clearly match one command, ask a clarifying question.
 If the request spans multiple sub-skills (e.g., "help me plan and script my next video"),
@@ -53,7 +56,9 @@ run the relevant sub-skills sequentially, passing output from each as input to t
 
 ## Context-Gathering Protocol
 
-Before invoking ANY sub-skill, you MUST collect these three inputs. If any are missing, ask:
+Before invoking ANY sub-skill (except `engine`, which runs its own strict state-by-state
+input flow — see `sub-skills/content-engine.md`), you MUST collect these three inputs.
+If any are missing, ask:
 
 1. **Channel niche/topic** — What is the channel about? Be specific (not "tech" — "budget Android phone reviews").
 2. **Channel size tier:**

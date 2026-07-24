@@ -5,8 +5,8 @@
 This repository contains **Claude YouTube**, a Claude Code skill for YouTube creators.
 It covers channel audits, video SEO, retention-engineered scripts, hook writing, thumbnail
 briefs, content strategy, Shorts optimization, analytics, monetization, competitor research,
-and cross-platform repurposing. 14 sub-skills, 9 reference guides, 9 channel templates,
-and 6 execution scripts.
+and cross-platform repurposing, plus a style-cloning content engine. 15 sub-skills,
+9 reference guides, 9 channel templates, and 6 execution scripts.
 
 ## Architecture
 
@@ -15,10 +15,11 @@ claude-youtube/
   CLAUDE.md                          # Project instructions (this file)
   skills/claude-youtube/             # Main skill (single skill, not orchestrator)
     SKILL.md                         # Entry point, routing, core rules
-    sub-skills/                      # 14 sub-skill instruction files (.md)
+    sub-skills/                      # 15 sub-skill instruction files (.md)
       audit.md, seo.md, script.md, hook.md, thumbnail.md,
       strategy.md, calendar.md, shorts.md, analyze.md,
-      repurpose.md, monetize.md, competitor.md, metadata.md, ideate.md
+      repurpose.md, monetize.md, competitor.md, metadata.md, ideate.md,
+      content-engine.md
     references/                      # 9 on-demand knowledge guides
     templates/                       # 9 channel type templates
     execution/                       # 6 Python scripts
@@ -47,6 +48,7 @@ claude-youtube/
 | `/youtube competitor` | Competitor analysis with parallel agents |
 | `/youtube metadata` | Copy-paste-ready upload package |
 | `/youtube ideate` | 10 ranked video ideas with keyword analysis |
+| `/youtube engine` | Style-cloning content engine (12-state pipeline: Style DNA → script → image prompts → thumbnails → metadata) |
 
 ## Development Rules
 
